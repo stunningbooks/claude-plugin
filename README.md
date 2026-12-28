@@ -8,7 +8,7 @@ It is made for owners, bookkeepers and accountants who use Stunning Books Online
 
 - You need a Stunning Books Online account, and the company owner must turn on API access for the company.
 - You choose which company Claude can reach. It can never see or do more than your own role allows.
-- Claude asks for permission to read and change records. For read-only access, uncheck **Allow changes** when you connect. Making changes also depends on your company's plan.
+- When you connect, **Allow changes** decides whether Claude can change records or only read them. In Claude it starts checked, so uncheck it if you only want answers. In Claude Code it starts unchecked, so check it if you want Claude Code to make changes. Making changes also depends on your company's plan.
 
 ## Try it
 
