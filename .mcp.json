@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stunningbooks": {
+      "type": "http",
+      "url": "https://api.stunningbooks.com/mcp"
+    }
+  }
+}

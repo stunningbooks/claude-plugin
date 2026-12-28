@@ -1,0 +1,25 @@
+{
+  "name": "stunning-books",
+  "displayName": "Stunning Books",
+  "version": "1.0.0",
+  "description": "Ask about your Stunning Books accounting, run financial reports, and add or update records such as invoices, bills, expenses and payments.",
+  "author": {
+    "name": "Stunning Books",
+    "email": "support@stunningbooks.com",
+    "url": "https://www.stunningbooks.com/"
+  },
+  "homepage": "https://www.stunningbooks.com/",
+  "privacyPolicyUrl": "https://www.stunningbooks.com/privacy-policy/",
+  "termsOfServiceUrl": "https://www.stunningbooks.com/terms-of-service/",
+  "license": "MIT",
+  "icon": "./assets/logo.png",
+  "keywords": [
+    "accounting",
+    "bookkeeping",
+    "invoices",
+    "bills",
+    "expenses",
+    "financial reports",
+    "small business"
+  ]
+}
